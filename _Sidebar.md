@@ -1,5 +1,5 @@
 #### [Debrief]()      
-#### [User Scenario's]()     
+#### [User Stories](https://github.com/kiara1404/so-nuts/wiki/User-stories)     
 ### PLANNING
 * #### [Week 1](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-1)    
 
