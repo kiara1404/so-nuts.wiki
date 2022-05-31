@@ -6,7 +6,3 @@
 
 ### ONDERZOEK
 * #### [Doelgroep]()
-
-### FEEDBACK
-* [Maandag 30-5]()
-
