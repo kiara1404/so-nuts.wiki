@@ -12,7 +12,7 @@ fetch('https://sonuts.chippr.dev/api/Token', {
 // .then(data => console.log(data))
 
 
-let token = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiZjQ3OTNkZTItMjRiOS00NjNiLTgzN2MtNGEwMWJjNWYwZDZlIiwicm9sZSI6IlBhcnRpY2lwYW50IiwibmJmIjoxNjU1NzU3MDAxLCJleHAiOjE2NTYzNjE4MDEsImlhdCI6MTY1NTc1NzAwMSwiaXNzIjoiU29udXRzIiwiYXVkIjoiU29udXRzIn0.I6lJL4ySRlY6BmF1bIkeU9lklASdI67Wiyr7QFH4Mio'
+let token = process.env.SECRET_KEY
 
 fetch('https://sonuts.chippr.dev/api/questionnaireResponses', {
     method: 'POST',
