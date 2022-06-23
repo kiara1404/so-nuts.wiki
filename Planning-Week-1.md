@@ -1,3 +1,8 @@
+### Style guide
+Voor de eerste ontmoeting met Chippr, werd er gevraagd om een styleguide te maken. Ik wilde graag met rustige kleuren werken.
+<img src="https://github.com/kiara1404/so-nuts/blob/main/styleguide.png">
+
+
 ### Eerste ontmoeting
 Dinsdag 24 mei ben ik langsgeweest bij het bedrijf Chippr. Hier hebben we kennis gemaakt en ook de opdracht uitgebreid besproken. Het werd al snel duidelijk dat ik erg veel vrijheid krijg voor het ontwerp. Er zijn wel een paar dingen waar rekening mee gehouden moet worden;
 * Doelgroep is 55+ en dus _geen_ gepensioneerden
