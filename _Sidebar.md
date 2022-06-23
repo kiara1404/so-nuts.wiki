@@ -13,9 +13,9 @@
 * #### [Week 5](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-5)    
 
 ## 🪞 REFLECTIE
-* #### [Single Page App]()     
-* #### [CSS To the rescue]()     
-* #### [Browser Technologies]()     
-* #### [Progressive Web Apps]()     
-* #### [Realtime web]()     
-* #### [Human Centered Design]()     
+* #### [Single Page App](https://github.com/kiara1404/so-nuts/wiki/Refectie#single-page-app)     
+* #### [CSS To the rescue](https://github.com/kiara1404/so-nuts/wiki/Refectie#css-to-the-rescue)     
+* #### [Browser Technologies](https://github.com/kiara1404/so-nuts/wiki/Refectie#browser-technologies)     
+* #### [Progressive Web Apps](https://github.com/kiara1404/so-nuts/wiki/Refectie#progressive-web-apps)     
+* #### [Realtime web](https://github.com/kiara1404/so-nuts/wiki/Refectie#realtime-web)     
+* #### [Human Centered Design](https://github.com/kiara1404/so-nuts/wiki/Refectie#human-centered-design)     
