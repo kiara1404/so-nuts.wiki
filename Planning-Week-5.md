@@ -37,10 +37,15 @@ app.post('/added_cardio', (req, res) => {
 })
 ```
 </details>
-Hoe stuur je dan meerdere json files mee in de .get? Ik wist dit ook niet. Na lang zoeken op het internet kwam ik op deze functie uit en na wat aanpassingen werkte het ook! Je moet hiervoor wel een het npm package `async` installeren. Ik kwam daarna ook nog op het probleem dat de data die ik wilde laten zien, als string ingeladen werd. Dit was een probleem omdat ik graag waardes bij elkaar wilde gaan optellen. Dus daarom de `.parseInt() functie.
+
+Hoe stuur je dan meerdere json files mee in de .get? Ik wist dit ook niet. Na lang zoeken op het internet kwam ik op deze functie uit en na wat aanpassingen werkte het ook! Je moet hiervoor wel een het npm package async installeren. Ik kwam daarna ook nog op het probleem dat de data die ik wilde laten zien, als string ingeladen werd. Dit was een probleem omdat ik graag waardes bij elkaar wilde gaan optellen. Dus daarom de `.parseInt() `functie.
 <details>
+
 <summary> .get functie van dashboard </summary>
+
+
 ```js
+
 //dashboard
 app.get('/dashboard', (req, res) => {
     const files = ['public/json/cardio.json', 'public/json/kracht.json', 'public/json/kcal.json', 'public/json/eiwitten.json', 'public/json/groente.json'];
@@ -69,7 +74,5 @@ app.get('/dashboard', (req, res) => {
             groenteData: groenteData
         });
     })
-});
-
-```
+});```
 </details>
