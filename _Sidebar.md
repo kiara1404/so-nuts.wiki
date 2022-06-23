@@ -1,4 +1,4 @@
-
+####[Home](https://github.com/kiara1404/so-nuts/wiki/home)
 #### [User Stories](https://github.com/kiara1404/so-nuts/wiki/User-stories) 
 ## 🎨 DESIGN RATIONALE     
 * #### [Debrief](https://github.com/kiara1404/so-nuts/wiki/Debrief)      
