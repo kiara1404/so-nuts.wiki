@@ -162,3 +162,12 @@ app.get('/dashboard', (req, res) => {
 
 ### Progressie pagina gemaakt
 <img src="https://github.com/kiara1404/so-nuts/blob/main/wiki_img/Screenshot%202022-06-23%20at%2021.59.22.png" width="300px">
+Ik heb lang nagedacht over de content van deze pagina. Ik wilde graag de doelen laten zien maar ook wat tips meegeven. Het idee is dat de tips getoond worden op basis van welke doelen minder goed gaan. Dit om de gebruiker te motiveren om op die doelen te letten.
+
+### Wishlist
+Omdat ik best wel lang heb gewacht met het schrijven van een paar core functionaliteiten, ben ik erachter gekomen dat ik mezelf een beetje in de vingers heb gesneden. Want doordat ik deze week daarmee aan de slag ben gegaan, kwam ik weer tot nieuwe inzichten die ik graag had willen implemeteren maar die helaas niet meer kunnen door gebrek aan tijd.
+* Ik wilde bij resultaten pagina, de geselecteerde doelen graag in een json file zetten en mee sturen naar het dashboard zodat het dynamischer was geweest.
+* Ik had graag een optie gewild waarin de gebruiker zijn eigen doelen had kunnen aanpassen.
+* Ik had erg graag gewild dat alle ingevoerde data opgeslagen in een json zou worden zodat je echt data per week had kunnen bekijken.
+* Ik had graag wat meer willen doen met de nieuwe API van Chippr maar dit was te moeilijk om in een week te implementeren.
+* Input van het formulier willen opslaan in localStorage.
