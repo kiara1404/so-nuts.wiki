@@ -59,3 +59,11 @@ if (form) {
 ```
 </details>
 
+Ik ben aan de slag gegaan met het zoeken op internet hoe ik het beste progress bars kan maken. Helaas is het mij nog niet gelukt om deze te kunnen updaten. Voor nu zijn ze nog geanimeerd met CSS en dus geen echte indicatie.
+
+### Feedback met Winnie & Wouter
+
+### Code & Design reviews
+
+### Wat ga ik allemaal doen voor volgende week?
+
