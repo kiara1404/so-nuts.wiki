@@ -3,7 +3,8 @@
 ## 🎨 DESIGN RATIONALE     
 * #### [Debrief](https://github.com/kiara1404/so-nuts/wiki/Debrief)      
 * #### [Probleem definitie]()    
-* #### [Mijn oplossing](Code uitleg)       
+* #### [Mijn oplossing]()   
+* #### [Code uitleg]()    
 ## 📚 PRODUCT BIOGRAFIE
 * #### [Week 1](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-1)    
 * #### [Week 2](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-2) 
