@@ -80,7 +80,7 @@ function goalAchieved(x, el, value) {
 }
 ```
 
-</details
+</details>
 
 
 ### Klooien met node FileSystem. 
