@@ -12,3 +12,10 @@
 * #### [Week 4](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-4)    
 * #### [Week 5](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-5)    
 
+## 🪞 REFLECTIE
+* #### [Single Page Webapp]()     
+* #### [CSS To the rescue]()     
+* #### [Browser Technologies]()     
+* #### [Progressive Web Apps]()     
+* #### [Realtime web]()     
+* #### [Human Centered Design]()     
