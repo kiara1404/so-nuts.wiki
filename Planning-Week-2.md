@@ -1,4 +1,7 @@
-Na het gesprek met Kevin en Winnie heb ik een aantal punten in mijn ontwerp waar ik aan wil werken
+Op maandag had ik het eerste feedback gesprek met Winnie en Kevin. Ik had tot dit moment alleen nog maar vragen van de questionnaire uit het json file gezien en deze hard coded in een formulier gezet en een landingspage gemaakt. Hieronder zie je een screenshot van mijn eerste ontwerp. Hier had ik al het lettertype van de body aangepast. Dit was eigenlijk 'Georgia. 
+<img src="https://github.com/kiara1404/so-nuts/blob/main/Screenshot%202022-05-31%20at%2012.13.17.png" width ="450">
+
+Winnie en Kevin hadden aardig wat feedback op mijn eerste ontwerp. 
 * Achtergrond was te druk > Zorg ervoor dat focus niet naar het verkeerde punt gaat. Soms _less = more_
 * Gebruik één font of fonts die op elkaar lijken. Dus Georgia vervangen.
 * questionnaire.json gaan implementeren in concept
@@ -7,8 +10,11 @@ Na het gesprek met Kevin en Winnie heb ik een aantal punten in mijn ontwerp waar
 Als ik per se afbeeldingen wil implementeren:
 * Creëer sfeer met afbeeldingen maar zorg ervoor dat de afbeeldingen relevant zijn
 
+De rest van de week was ik bezig met routing en EJS. Ik wilde graag de vragen vanuit de json file halen en met EJS in mijn html pagina's renderen. 
+Ook wilde ik graag beginnen aan een dashboard pagina maar liep ik tegen een muur aan. Ik wist niet zo goed hoe ik nu verder moest en wat ik op die pagina wilde laten zien. Ik had wel alvast een dashboard pagina gemaakt met twee verschillende blokken. één voor voeding en één voor beweging. Ik had alleen nog geen content om die blokken mee te vullen...
 
 ### Wat ga ik volgende week laten zien?
 * Verbeterd ontwerp
 * questionnaire implementeren > dynamisch maken
 * Dashboard pagina
+
