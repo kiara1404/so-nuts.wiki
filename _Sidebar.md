@@ -3,6 +3,6 @@
 ### PLANNING
 * #### [Week 1](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-1)    
 * #### [Week 2](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-2) 
-* #### [Week 2](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-3) 
-* #### [Week 2](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-4)    
+* #### [Week 3](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-3) 
+* #### [Week 4](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-4)    
 
