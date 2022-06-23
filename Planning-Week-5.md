@@ -1,7 +1,87 @@
 De laatste week van de meesterproef alweer... Ik moet nog veel te veel doen, geen idee of alles gaat lukken.
 Ik ben deze week als een gek JavaScript gaan schrijven. 
-* Ik heb allemaal functies moeten schrijven om de progressbars werkend te krijgen
-* Nieuwe pagina's moeten toevoegen waarin je data per categorie kan toevoegen.
+
+### Clientside JS
+Om de progressbars te laten werken heb ik veel verschillende manieren geprobeerd. Veel werkte niet. Toen kam ik een filmpje tegen waarin ze het vrij simpel deden. Dit werkte eindelijk bij mij, alleen is het niet de meest optimale manier. Er wordt namelijk gebruik gemaakt van inline styling en ik weet dat dit een bad practice is. Nu heb ik er toch voor gekozen om dit te gebruiken omdat mijn verlangen om een dynamische progressBar te hebben erg groot was. Ik heb nog naar alternatieve manieren gezocht maar al deze manieren waren iets te hoog gegrepen voor mij en aangezien ik dit uitgesteld heb naar de allerlaatste week, probeerde ik te doen wat ik kon. Ik heb ook nog geprobeerd om een dynamische functie te schrijven zodat ik deze overal voor kon gebruiken maar dit is niet gelukt. Ik heb nu een functie per progressbar. 
+<details>
+<summary> Code voor progressBar op het dashboard </summary>
+
+```js
+
+if(dashboardPage){
+    const kcalValue = document.querySelector('.kcal_value').innerHTML;
+    const eiwitValue = document.querySelector('.eiwit_value').innerHTML;
+    const groenteValue = document.querySelector('.groente_value').innerHTML;
+    const kcalGoal = document.querySelector('.kcal_goal').innerHTML;
+    const eiwitGoal = document.querySelector('.eiwit_goal').innerHTML;
+    const groenteGoal = document.querySelector('.groente_goal').innerHTML;
+    const currKcalGoal = kcalValue / kcalGoal;
+    const currEiwitGoal = eiwitValue / eiwitGoal;
+    const currGroenteGoal = groenteValue / groenteGoal;
+    const voedselAverage = (currKcalGoal + currEiwitGoal + currGroenteGoal) / 3 * 100;
+
+
+function bewegingProgressBar() {
+    let progress = document.querySelector('.dashboard .container:nth-of-type(1) .progressBar')
+    const value = document.querySelector('#beweging_value').innerHTML;
+    const goal = document.querySelector('#beweging_goal').innerHTML;
+    const currGoal = value / goal;
+    const width = currGoal * 100 + '%';
+    progress.style.width = width;
+    }
+
+ function voedingProgressBar() {
+        progress = document.querySelector('.dashboard .container:nth-of-type(2) .progressBar');
+        progress.style.width = voedselAverage + '%';
+    }
+}
+```
+
+</details>
+
+Niet aleen heb ik ervoor gezorgd dat wanneer het doel op het dashboard gehaald is, de progressbar helemaal vol is. Ik heb het ook werkend gekregen dat de checkmark groen kleurt. 
+
+<details>
+<summary>Checkmark validation code</summary>
+
+### HTML & EJS
+```html
+            <div class="pbContainer">
+                <div class="progressBar"></div>
+            </div>
+            <div>
+                <% let totalMin = cardioData + krachtData %>
+                <% if(cardioData && krachtData) { %>
+                <p>
+                    <span id="beweging_value">
+                        <%= totalMin %>
+                    </span>/week
+                </p>
+                <% } %>
+                <ul>
+                    <li>vandaag: 0</li>
+                    <li>doel: <span id="beweging_goal"> 150</span></li>
+                </ul>
+            </div>
+            <%- include('../partials/checkmark.ejs') %>
+```
+
+### JS
+```js
+goalAchieved(1, 'container', document.querySelector('#beweging_value').innerHTML);
+goalAchieved(2, 'container', (voedselAverage));
+
+function goalAchieved(x, el, value) {
+    const checkmark = document.querySelector(`.${el}:nth-of-type(${x}) .checkmark i`);
+    console.log(value)
+    if (value >= 100) {
+        addClass(checkmark, 'goal_achieved');
+    }
+}
+```
+
+</details
+
 
 ### Klooien met node FileSystem. 
 Er kan maar één object aan een json file worden toegevoegd en elke keer als je nieuwe gegevens toevoegd, worden de oude overschreven. 
@@ -39,8 +119,8 @@ app.post('/added_cardio', (req, res) => {
 </details>
 
 Hoe stuur je dan meerdere json files mee in de .get? Ik wist dit ook niet. Na lang zoeken op het internet kwam ik op deze functie uit en na wat aanpassingen werkte het ook! Je moet hiervoor wel een het npm package async installeren. Ik kwam daarna ook nog op het probleem dat de data die ik wilde laten zien, als string ingeladen werd. Dit was een probleem omdat ik graag waardes bij elkaar wilde gaan optellen. Dus daarom de `.parseInt() `functie.
-<details>
 
+<details>
 <summary> .get functie van dashboard </summary>
 
 
