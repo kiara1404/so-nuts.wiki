@@ -13,7 +13,7 @@
 * #### [Week 5](https://github.com/kiara1404/so-nuts/wiki/Planning-Week-5)    
 
 ## 🪞 REFLECTIE
-* #### [Single Page Webapp]()     
+* #### [Single Page App]()     
 * #### [CSS To the rescue]()     
 * #### [Browser Technologies]()     
 * #### [Progressive Web Apps]()     
