@@ -1,5 +1,6 @@
-Op maandag had ik het eerste feedback gesprek met Winnie en Kevin. Ik had tot dit moment alleen nog maar vragen van de questionnaire uit het json file gezien en deze hard coded in een formulier gezet en een landingspage gemaakt. Hieronder zie je een screenshot van mijn eerste ontwerp. Hier had ik al het lettertype van de body aangepast. Dit was eigenlijk 'Georgia. 
-<img src="https://github.com/kiara1404/so-nuts/blob/main/Screenshot%202022-05-31%20at%2012.13.17.png" width ="450">
+Op maandag had ik het eerste feedback gesprek met Winnie en Kevin. Ik had tot dit moment alleen nog maar vragen van de questionnaire uit het json file gezien en deze hard coded in een formulier gezet en een landingspage gemaakt. Hieronder zie je een screenshot van mijn eerste ontwerp. Hier had ik al het lettertype van de body aangepast. Dit was eigenlijk 'Georgia.        
+
+<img src="https://github.com/kiara1404/so-nuts/blob/main/Screenshot%202022-05-31%20at%2012.13.17.png" width ="300">
 
 Winnie en Kevin hadden aardig wat feedback op mijn eerste ontwerp. 
 * Achtergrond was te druk > Zorg ervoor dat focus niet naar het verkeerde punt gaat. Soms _less = more_
