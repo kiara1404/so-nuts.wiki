@@ -2,7 +2,7 @@
 #### [User Stories](https://github.com/kiara1404/so-nuts/wiki/User-stories) 
 ## 🎨 DESIGN RATIONALE     
 * #### [Debrief](https://github.com/kiara1404/so-nuts/wiki/Debrief)      
-* #### [Probleem definitie]()    
+* #### [Probleem definitie](https://github.com/kiara1404/so-nuts/wiki/Design-Rationale#probleem-definitie)    
 * #### [Mijn oplossing]()   
 * #### [Code uitleg]()    
 ## 📚 PRODUCT BIOGRAFIE
