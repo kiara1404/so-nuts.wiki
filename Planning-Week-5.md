@@ -154,5 +154,11 @@ app.get('/dashboard', (req, res) => {
             groenteData: groenteData
         });
     })
-});```
+});
+```
+
 </details>
+
+
+### Progressie pagina gemaakt
+<img src="https://github.com/kiara1404/so-nuts/blob/main/wiki_img/Screenshot%202022-06-23%20at%2021.59.22.png" width="300px">
